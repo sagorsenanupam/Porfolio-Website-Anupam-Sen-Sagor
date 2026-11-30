@@ -26,7 +26,7 @@ const roles = [
 
 export function Leadership() {
   return (
-    <section id="leadership" className="py-28 px-6 relative">
+    <section id="leadership" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-6xl mx-auto">
         <SectionHeader index="06" title="leadership.log" command="cat ~/campus.log" />
 

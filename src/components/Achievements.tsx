@@ -69,7 +69,7 @@ const workingPapers = [
 
 export function Achievements() {
   return (
-    <section id="publications" className="py-28 px-6 relative">
+    <section id="publications" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-6xl mx-auto">
         <SectionHeader index="05" title="education & accolades" command="grep -r 'award\\|paper' ~/" />
 
@@ -121,13 +121,13 @@ export function Achievements() {
                 whileHover={{ y: -2 }}
                 className="terminal-card rounded-md p-5"
               >
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
                   <div className="flex-1">
                     <h4 className="text-sm font-bold text-foreground leading-snug">{p.title}</h4>
                     <p className="text-xs text-muted-foreground mt-1">{p.authors}</p>
                     <p className="text-xs text-muted-foreground/70 mt-2 leading-relaxed">{p.detail}</p>
                   </div>
-                  <div className="flex flex-col items-end gap-2 shrink-0">
+                  <div className="flex flex-row sm:flex-col items-center sm:items-end justify-between sm:justify-start gap-2 shrink-0">
                     <span className="text-[10px] px-2 py-0.5 border border-amber/40 text-amber rounded-sm whitespace-nowrap">
                       {p.status}
                     </span>
@@ -164,8 +164,8 @@ export function Achievements() {
                   transition={{ delay: i * 0.1 }}
                   className="terminal-card rounded-md p-5"
                 >
-                  <div className="flex justify-between items-baseline gap-2 mb-1">
-                    <h4 className="text-lg font-bold text-foreground">{e.school}</h4>
+                  <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 sm:gap-2 mb-1">
+                    <h4 className="text-base sm:text-lg font-bold text-foreground">{e.school}</h4>
                     <span className="text-xs text-amber whitespace-nowrap">{e.when}</span>
                   </div>
                   <p className="text-sm text-terminal">{e.degree}</p>

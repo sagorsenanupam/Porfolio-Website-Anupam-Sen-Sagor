@@ -48,7 +48,7 @@ const marquee = [
 
 export function Skills() {
   return (
-    <section id="skills" className="py-28 px-6 relative">
+    <section id="skills" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-6xl mx-auto">
         <SectionHeader index="04" title="tech_stack" command="ls -la ~/skills" />
 
@@ -85,13 +85,13 @@ export function Skills() {
         </div>
       </div>
 
-      <div className="mt-20 overflow-hidden border-y border-border py-6 relative">
-        <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-background to-transparent z-10" />
-        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-background to-transparent z-10" />
-        <div className="flex marquee-track gap-12 whitespace-nowrap">
+      <div className="mt-14 md:mt-20 overflow-hidden border-y border-border py-5 md:py-6 relative">
+        <div className="absolute inset-y-0 left-0 w-12 sm:w-24 bg-gradient-to-r from-background to-transparent z-10" />
+        <div className="absolute inset-y-0 right-0 w-12 sm:w-24 bg-gradient-to-l from-background to-transparent z-10" />
+        <div className="flex marquee-track gap-8 md:gap-12 whitespace-nowrap">
           {[...marquee, ...marquee].map((t, i) => (
-            <span key={i} className="text-2xl md:text-3xl font-bold text-muted-foreground/40 hover:text-terminal transition-colors">
-              {t} <span className="text-terminal/40 mx-4">◆</span>
+            <span key={i} className="text-xl sm:text-2xl md:text-3xl font-bold text-muted-foreground/40 hover:text-terminal transition-colors">
+              {t} <span className="text-terminal/40 mx-3 md:mx-4">◆</span>
             </span>
           ))}
         </div>

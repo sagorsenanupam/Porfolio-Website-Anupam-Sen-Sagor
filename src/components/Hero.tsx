@@ -39,7 +39,7 @@ export function Hero() {
       <div className="absolute inset-0 grid-bg opacity-60" />
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background pointer-events-none" />
 
-      <div className="relative max-w-6xl mx-auto px-6 w-full grid lg:grid-cols-12 gap-12 items-center">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 w-full grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <div className="lg:col-span-7">
           <motion.p
             initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
@@ -52,7 +52,7 @@ export function Hero() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.95]"
+            className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.95]"
           >
             <span className="text-foreground">Anupam</span>
             <br />
@@ -62,7 +62,7 @@ export function Hero() {
 
           <motion.div
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}
-            className="mt-8 text-lg md:text-2xl text-muted-foreground"
+            className="mt-6 sm:mt-8 text-base sm:text-lg md:text-2xl text-muted-foreground break-words"
           >
             <span className="text-cyan">const</span>{" "}
             <span className="text-amber">role</span>{" "}
@@ -166,17 +166,17 @@ export function Hero() {
 
             {/* System Specs Footer */}
             <div className="px-4 py-3 border-t border-border bg-card/80 text-[11px] font-mono space-y-1.5">
-              <div className="flex items-center justify-between text-muted-foreground">
-                <span><span className="text-terminal">❯</span> role:</span>
-                <span className="text-foreground">AI Researcher &amp; Full-Stack</span>
+              <div className="flex items-center justify-between gap-2 text-muted-foreground">
+                <span className="shrink-0"><span className="text-terminal">❯</span> role:</span>
+                <span className="text-foreground text-right">AI Researcher &amp; Full-Stack</span>
               </div>
-              <div className="flex items-center justify-between text-muted-foreground">
-                <span><span className="text-terminal">❯</span> lab:</span>
-                <span className="text-amber">ELITE Research Lab LLC</span>
+              <div className="flex items-center justify-between gap-2 text-muted-foreground">
+                <span className="shrink-0"><span className="text-terminal">❯</span> lab:</span>
+                <span className="text-amber text-right">ELITE Research Lab LLC</span>
               </div>
-              <div className="flex items-center justify-between text-muted-foreground">
-                <span><span className="text-terminal">❯</span> focus:</span>
-                <span className="text-cyan">XAI · CV · GenAI · MERN</span>
+              <div className="flex items-center justify-between gap-2 text-muted-foreground">
+                <span className="shrink-0"><span className="text-terminal">❯</span> focus:</span>
+                <span className="text-cyan text-right">XAI · CV · GenAI · MERN</span>
               </div>
             </div>
           </div>

@@ -4,17 +4,17 @@ import { TerminalWindow, Prompt } from "./Terminal";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-28 px-6 relative">
+    <section id="contact" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-4xl mx-auto">
         <SectionHeader index="07" title="get_in_touch" command="./contact.sh --init" />
 
         <TerminalWindow title="contact.sh — bash">
-          <div className="space-y-3 text-sm md:text-base">
+          <div className="space-y-3 text-xs sm:text-sm md:text-base">
             <Prompt>./contact.sh --init</Prompt>
-            <p className="text-muted-foreground pl-4">
+            <p className="text-muted-foreground pl-2 sm:pl-4">
               <span className="text-terminal">›</span> Initialising secure channel...
             </p>
-            <p className="text-muted-foreground pl-4">
+            <p className="text-muted-foreground pl-2 sm:pl-4">
               <span className="text-terminal">›</span> Handshake complete.
             </p>
             <Prompt>echo "Let's build something together."</Prompt>
@@ -24,13 +24,13 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="text-3xl md:text-5xl font-bold text-foreground pt-4 pl-4"
+              className="text-2xl sm:text-3xl md:text-5xl font-bold text-foreground pt-4 pl-2 sm:pl-4"
             >
               Let's build something{" "}
               <span className="text-terminal glow-terminal">together.</span>
             </motion.h2>
 
-            <div className="pt-6 pl-4 grid sm:grid-cols-2 gap-3">
+            <div className="pt-6 pl-2 sm:pl-4 grid sm:grid-cols-2 gap-3">
               {[
                 { label: "email", value: "senanupam10@gmail.com", href: "mailto:senanupam10@gmail.com" },
                 { label: "phone", value: "+880 1797 223939", href: "tel:+8801797223939" },
@@ -47,19 +47,19 @@ export function Contact() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.1 + i * 0.06 }}
                   whileHover={{ y: -3 }}
-                  className="group flex items-center justify-between gap-4 px-4 py-3 border border-border rounded-sm hover:border-terminal hover:bg-terminal/5 transition-all"
+                  className="group flex items-center justify-between gap-3 px-3 sm:px-4 py-3 border border-border rounded-sm hover:border-terminal hover:bg-terminal/5 transition-all min-w-0"
                 >
-                  <span className="text-xs text-muted-foreground uppercase tracking-widest">
+                  <span className="text-[11px] sm:text-xs text-muted-foreground uppercase tracking-widest shrink-0">
                     {c.label}
                   </span>
-                  <span className="text-sm text-foreground group-hover:text-terminal transition-colors truncate">
+                  <span className="text-xs sm:text-sm text-foreground group-hover:text-terminal transition-colors truncate min-w-0">
                     {c.value} <span className="opacity-0 group-hover:opacity-100 transition-opacity">↗</span>
                   </span>
                 </motion.a>
               ))}
             </div>
 
-            <div className="pt-6 pl-4">
+            <div className="pt-6 pl-2 sm:pl-4">
               <Prompt path="~">
                 <span className="text-muted-foreground">based in</span>{" "}
                 <span className="text-amber">Dhaka, Bangladesh</span>

@@ -193,7 +193,7 @@ export function Projects() {
       : projectsData.filter((p) => p.category === activeCategory);
 
   return (
-    <section id="projects" className="py-28 px-6 relative">
+    <section id="projects" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-6xl mx-auto">
         <SectionHeader
           index="03"
@@ -290,7 +290,7 @@ export function Projects() {
                 </div>
 
                 {/* Card Content */}
-                <div className="p-6 flex-1 flex flex-col justify-between">
+                <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between">
                   <div>
                     <h3 className="text-xl font-bold text-foreground group-hover:text-terminal transition-colors">
                       {project.title}
@@ -327,7 +327,7 @@ export function Projects() {
                     </div>
 
                     {/* Action Links */}
-                    <div className="flex items-center gap-3 text-xs font-mono">
+                    <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs font-mono">
                       {project.paperUrl && (
                         <a
                           href={project.paperUrl}

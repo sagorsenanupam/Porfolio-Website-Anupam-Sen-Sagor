@@ -11,7 +11,7 @@ const stats = [
 
 export function About() {
   return (
-    <section id="about" className="py-28 px-6 relative">
+    <section id="about" className="py-16 md:py-28 px-4 sm:px-6 relative">
       <div className="max-w-6xl mx-auto">
         <SectionHeader index="01" title="about_me" command="cat profile.md" />
 

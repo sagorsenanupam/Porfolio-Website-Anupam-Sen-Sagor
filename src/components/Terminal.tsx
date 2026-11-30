@@ -24,7 +24,7 @@ export function TerminalWindow({
         <span className="h-3 w-3 rounded-full bg-terminal/80" />
         <span className="ml-3 text-xs text-muted-foreground tracking-wide">{title}</span>
       </div>
-      <div className="p-6 md:p-8 relative scanlines">{children}</div>
+      <div className="p-4 sm:p-6 md:p-8 relative scanlines">{children}</div>
     </motion.div>
   );
 }
