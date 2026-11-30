@@ -6,19 +6,19 @@ const groups = [
     key: "ai_ml",
     icon: "🧠",
     title: "AI & Machine Learning",
-    items: ["Computer Vision", "NLP", "Generative AI", "Explainable AI", "Agentic AI", "Vision-Language"],
+    items: ["Computer Vision", "NLP", "Generative AI", "Explainable AI (XAI)", "Agentic AI", "Vision-Language Models"],
   },
   {
     key: "languages",
     icon: "{ }",
     title: "Programming Languages",
-    items: ["Python", "JavaScript", "Node.js", "C", "PHP"],
+    items: ["Python", "JavaScript (ES6+)", "TypeScript", "C", "PHP", "SQL"],
   },
   {
     key: "web",
     icon: "</>",
     title: "Web & Full-Stack",
-    items: ["MERN Stack", "React.js", "Laravel", "User-Centric Design"],
+    items: ["MERN Stack", "React.js", "Next.js", "Node.js", "Express.js", "RESTful APIs", "Tailwind CSS", "Laravel"],
   },
   {
     key: "robotics",
@@ -30,19 +30,20 @@ const groups = [
     key: "data",
     icon: "▦",
     title: "Databases",
-    items: ["MySQL", "MongoDB"],
+    items: ["MySQL", "MongoDB", "PostgreSQL"],
   },
   {
     key: "tools",
     icon: "⌘",
     title: "Tools & Environments",
-    items: ["Linux Mint", "Git", "Model Training", "Adobe Illustrator", "Canva"],
+    items: ["Linux Mint", "Git / GitHub", "Docker", "Postman", "Model Debugging", "Adobe Illustrator", "Canva"],
   },
 ];
 
 const marquee = [
-  "Python", "React", "Node.js", "MongoDB", "MySQL", "TensorFlow", "PyTorch",
-  "Laravel", "Linux", "Git", "Computer Vision", "NLP", "GenAI", "XAI",
+  "Python", "TypeScript", "React", "Next.js", "Node.js", "Express.js",
+  "MongoDB", "PostgreSQL", "MySQL", "PyTorch", "Docker", "Tailwind CSS",
+  "Computer Vision", "NLP", "GenAI", "XAI", "Linux", "Git",
 ];
 
 export function Skills() {

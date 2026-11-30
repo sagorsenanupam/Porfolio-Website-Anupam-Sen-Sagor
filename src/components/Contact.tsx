@@ -6,7 +6,7 @@ export function Contact() {
   return (
     <section id="contact" className="py-28 px-6 relative">
       <div className="max-w-4xl mx-auto">
-        <SectionHeader index="06" title="get_in_touch" command="./contact.sh --init" />
+        <SectionHeader index="07" title="get_in_touch" command="./contact.sh --init" />
 
         <TerminalWindow title="contact.sh — bash">
           <div className="space-y-3 text-sm md:text-base">
@@ -34,8 +34,8 @@ export function Contact() {
               {[
                 { label: "email", value: "senanupam10@gmail.com", href: "mailto:senanupam10@gmail.com" },
                 { label: "phone", value: "+880 1797 223939", href: "tel:+8801797223939" },
-                { label: "github", value: "@anupamsensagor", href: "https://github.com/anupamsensagor" },
-                { label: "linkedin", value: "@anupamsensagor", href: "https://linkedin.com/in/anupamsensagor" },
+                { label: "github", value: "@anupamsensagor", href: "https://github.com/sagorsenanupam" },
+                { label: "linkedin", value: "@anupamsensagor", href: "https://linkedin.com/in/anupam-sen-sagor" },
               ].map((c, i) => (
                 <motion.a
                   key={c.label}

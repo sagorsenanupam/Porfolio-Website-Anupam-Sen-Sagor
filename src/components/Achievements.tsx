@@ -15,24 +15,57 @@ const education = [
     school: "Dhaka College",
     degree: "Higher Secondary Certificate — Science",
     when: "Jun '19 — Jun '21",
-    grade: "CGPA: 5.00",
+    grade: "GPA: 5.00",
     where: "Dhaka, Bangladesh",
+  },
+  {
+    school: "The University of Tokyo",
+    degree: "Certificate — GCI World Data Science Course (Passed Final Assessment)",
+    when: "Apr '26 — Aug '26",
+    grade: "Completed",
+    where: "Matsuo-Iwasawa Laboratory · Remote",
   },
 ];
 
 const awards = [
-  { icon: "🥈", title: "Queen's Commonwealth Essay", detail: "Silver Award, 2022" },
-  { icon: "🥉", title: "Duke of Edinburgh International", detail: "Bronze Award, 2024" },
-  { icon: "🎵", title: "Chhayanaut Sangeet Bidyaniketan", detail: "Certified Singer" },
-  { icon: "🏆", title: "Best Volunteer", detail: "Dhaka College English Language Club" },
+  { icon: "🏆", title: "1st Position — Research Competition 2026", detail: "ELITE Research Lab LLC · ML & Predictive Modeling" },
+  { icon: "🤖", title: "Finalist — Infinity AI BuildFest 2026", detail: "AI-driven EdTech solution for Bangladesh" },
+  { icon: "🥈", title: "Queen's Commonwealth Essay", detail: "Silver Awarded" },
+  { icon: "🥉", title: "Duke of Edinburgh International", detail: "Bronze Awarded" },
+  { icon: "🎵", title: "Chhayanaut Sangeet Vidyayatan", detail: "Certified Singer" },
+  { icon: "🏅", title: "Best Volunteer", detail: "Dhaka College English Language Club" },
 ];
 
 const publication = {
   title: "Climate Pattern Shift Index (CPSI)",
   subtitle: "A Machine Learning-Based Metric for Analysing Temporal Instability in Annual Temperature Profiles",
-  venue: "FTNCT-08 International Conference — Accepted, Procedia Computer Science",
+  venue: "FTNCT-08 International Conference — Accepted, Procedia Computer Science, Elsevier, 2026",
   url: "https://www.sciencedirect.com/science/article/pii/S1877050926015103?via%3Dihub",
 };
+
+const workingPapers = [
+  {
+    title: "PhysDualNet: Physics-Guided Dual-Stream Underwater Depth Estimation",
+    authors: "Anupam Sen Sagor, A. A. Z. Rafi, I. Ahmed",
+    detail: "Dual-stream SE-attention network fusing Beer-Lambert priors with ResNet-18; 0.503 AbsRel on USOD10K.",
+    status: "Working Paper, 2026",
+    url: "https://github.com/sagorsenanupam",
+  },
+  {
+    title: "When Domain-Specific Pretraining Does Not Help: Ultrasound Foundation Models",
+    authors: "M. F. T. Sami, J. Dhar, K. Rahman, Anupam Sen Sagor, D. K. Saha",
+    detail: "Critical analysis of domain-specific pretraining efficacy for ultrasound medical imaging.",
+    status: "In Prep, 2026",
+    url: null,
+  },
+  {
+    title: "Grounded Vision-Language Framework for Radiology Report Generation",
+    authors: "I. Ahmed, D. Chowdhury, Anupam Sen Sagor, A. A. Z. Rafi",
+    detail: "Vision-language grounding approach for automated clinical radiology report generation.",
+    status: "In Prep, 2026",
+    url: null,
+  },
+];
 
 export function Achievements() {
   return (
@@ -71,6 +104,50 @@ export function Achievements() {
             <p className="mt-4 text-xs text-cyan">{publication.venue}</p>
           </div>
         </motion.a>
+
+        {/* Working Papers */}
+        <div className="mb-12">
+          <h3 className="text-xs text-muted-foreground uppercase tracking-widest mb-4">
+            <span className="text-terminal">▸</span> working papers &amp; in prep
+          </h3>
+          <div className="space-y-3">
+            {workingPapers.map((p, i) => (
+              <motion.div
+                key={p.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                whileHover={{ y: -2 }}
+                className="terminal-card rounded-md p-5"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex-1">
+                    <h4 className="text-sm font-bold text-foreground leading-snug">{p.title}</h4>
+                    <p className="text-xs text-muted-foreground mt-1">{p.authors}</p>
+                    <p className="text-xs text-muted-foreground/70 mt-2 leading-relaxed">{p.detail}</p>
+                  </div>
+                  <div className="flex flex-col items-end gap-2 shrink-0">
+                    <span className="text-[10px] px-2 py-0.5 border border-amber/40 text-amber rounded-sm whitespace-nowrap">
+                      {p.status}
+                    </span>
+                    {p.url && (
+                      <a
+                        href={p.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[10px] text-terminal hover:underline flex items-center gap-1"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        GitHub <ExternalLink className="h-3 w-3 inline-block" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
 
         <div className="grid md:grid-cols-2 gap-10">
           <div>

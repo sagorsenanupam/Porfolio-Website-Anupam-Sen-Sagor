@@ -65,21 +65,21 @@ export const projectsData: Project[] = [
   },
   {
     id: "ascend-fullstack",
-    title: "Full-Stack Enterprise Analytics Portal",
-    subtitle: "High-Performance Dashboard & Real-Time Management",
+    title: "SponsorMetrics",
+    subtitle: "Sponsorship & Campaign Intelligence Platform",
     category: "fullstack",
     categoryLabel: "Full-Stack Web",
     description:
-      "Modern full-stack web application featuring authenticated role-based dashboards, real-time analytics stream, data visualization, and responsive modular architecture.",
+      "Engineered MERN platform featuring JWT auth, rule-based proposal strength scoring (/100), automated budget pacing alert engine triggering at 10% overspend projection, Gemini AI proposal drafting, and Hugging Face forensics to verify event delivery proofs.",
     highlights: [
-      "Built with React, Node.js, and Express with strict TypeScript typings",
+      "Built with React.js (Vite), Node.js, Express.js, MongoDB, Gemini AI API, Hugging Face API, Tailwind CSS",
       "Implemented live metric dashboards and interactive data visualizations",
       "Secure authentication and granular access control matrix",
     ],
-    techStack: ["React.js", "Node.js", "TypeScript", "Tailwind CSS", "REST API", "MongoDB"],
+    techStack: ["React.js (Vite)", "Node.js", "Express.js", "MongoDB", "Gemini AI API", "Hugging Face API", "Tailwind CSS", "JWT"],
     image: "", // <-- Add your image here, e.g.: "/projects/portal.png"
-    githubUrl: "https://github.com",
-    demoUrl: "",
+    githubUrl: "https://github.com/VolDrag/SponsorMetrics",
+    demoUrl: "https://sponsormetrics-web.onrender.com/",
     featured: true,
   },
   {
@@ -138,6 +138,42 @@ export const projectsData: Project[] = [
     demoUrl: "",
     featured: false,
   },
+  {
+    id: "the-local-link",
+    title: "The Local Link",
+    subtitle: "Community Services Directory & Booking Platform",
+    category: "fullstack",
+    categoryLabel: "Full-Stack Web",
+    description:
+      "Full-stack marketplace connecting residents with verified local technicians. Features role-based access for Seekers, Providers, and Admins, multi-filter service search, booking scheduling, ratings & reviews, and an admin analytics dashboard.",
+    highlights: [
+      "Role-based access control (Seekers / Providers / Admin) with JWT authentication",
+      "Multi-filter service search and real-time booking scheduling system",
+      "Admin analytics dashboard with ratings, reviews, and user management",
+    ],
+    techStack: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT Auth", "RESTful APIs", "MVC Architecture"],
+    image: "", // <-- Add your image here, e.g.: "/projects/local-link.png"
+    githubUrl: "https://github.com/sagorsenanupam",
+    featured: true,
+  },
+  {
+    id: "student-alumni-network",
+    title: "Student–Alumni Networking System",
+    subtitle: "Campus Mentorship & Connection Portal",
+    category: "fullstack",
+    categoryLabel: "Full-Stack Web",
+    description:
+      "Campus connection portal with role-based admin approval workflows for accounts and events, live event publishing ticker, filtered alumni directory, and real-time student-to-alumni mentorship messaging request system.",
+    highlights: [
+      "Role-based admin approval workflows for accounts and events",
+      "Live event publishing ticker and filtered alumni directory",
+      "Real-time student-to-alumni mentorship messaging request system",
+    ],
+    techStack: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Prisma ORM", "Tailwind CSS", "App Router"],
+    image: "", // <-- Add your image here, e.g.: "/projects/alumni-net.png"
+    githubUrl: "https://github.com/sagorsenanupam",
+    featured: true,
+  },
 ];
 
 const categories = [
@@ -175,11 +211,10 @@ export function Projects() {
                 key={c.key}
                 type="button"
                 onClick={() => setActiveCategory(c.key)}
-                className={`text-xs px-3 py-1.5 rounded-sm font-mono transition-all border ${
-                  isActive
-                    ? "bg-terminal/10 border-terminal text-terminal glow-terminal"
-                    : "border-border text-muted-foreground hover:border-terminal/40 hover:text-foreground"
-                }`}
+                className={`text-xs px-3 py-1.5 rounded-sm font-mono transition-all border ${isActive
+                  ? "bg-terminal/10 border-terminal text-terminal glow-terminal"
+                  : "border-border text-muted-foreground hover:border-terminal/40 hover:text-foreground"
+                  }`}
               >
                 {isActive && <span className="mr-1.5 text-terminal">●</span>}
                 {c.label}
